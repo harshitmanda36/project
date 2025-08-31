@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Welcome</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+    <style>
+        body {
+            margin: 0px;
+            display: block;
+            background-image: url('https://t3.ftcdn.net/jpg/02/05/23/26/360_F_205232638_mD976q54rdsDo3RKOBgqwfE8RalmZeiC.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            margin: 0px;
+        }
+
+        .period1,
+        .period2,
+        .period-details {
+            display: inline-block;
+            outline: none;
+            cursor: pointer;
+            font-size: 30px;
+            font-weight: 600;
+            border-radius: 8px;
+            padding: 15px 20px;
+            border: none;
+            background: linear-gradient(to right, blue 0%, rgb(227, 28, 95) 50%, blue 100%);
+            color: #fff;
+            margin-right: 20px;
+            text-decoration: none;
+            text-align: center;
+            margin-bottom: 20px;
+            position: relative;
+        }
+
+        .period1 i {
+            position: absolute;
+            right: 20px;
+            top: 80%;
+            transform: translateY(-50%);
+            color: #fff;
+        }
+
+        .period2 {
+            margin-top: 60px;
+        }
+        .period1 {
+            margin-top: 800px;
+        }
+
+        .period1:hover,
+        .period2:hover,
+        .period-details:hover {
+            background: linear-gradient(to right, rgb(227, 28, 95) 0%, blue 50%, rgb(227, 28, 95) 100%);
+        }
+
+        .button-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="button-container">
+        <div>
+            <a href="http://127.0.0.1:5000/period1" class="period1">Period 1</a>
+            <a href="http://127.0.0.1:5000/period1_details" class="period-details">View Period 1<i class="fas fa-eye"></i></a>
+        </div>
+        <div>
+            <a href="http://127.0.0.1:5000/period2" class="period2">Period 2</a>
+            <a href="http://127.0.0.1:5000/period2_details" class="period-details">View Period 2 <i class="fas fa-eye"></i></a>
+        </div>
+    </div>
+</body>
+
+</html>

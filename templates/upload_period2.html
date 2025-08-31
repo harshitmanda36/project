@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Face Recognition Attendance System</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body {
+            background-image: url('https://149695847.v2.pressablecdn.com/wp-content/uploads/2020/04/Learn-Facial-Recognition-scaled.jpg');
+            background-color: azure;
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .container {
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 20px;
+        }
+
+        .navbar {
+            text-align: center;
+        }
+
+        .navbar a {
+            font-size: 30px; /* Increased font size */
+            color: white;
+            background-color: green;
+            padding: 10px;
+            border: 2px solid red;
+            border-radius: 10px;
+        }
+
+        .mx-auto {
+            width: 80%;
+        }
+
+        .footer {
+            background-color: rgba(255, 255, 255, 0.8);
+            border-radius: 15px;
+            padding: 10px;
+            margin-top: 20px;
+            font-size: 30px; /* Increased font size */
+        }
+
+        .form-group label {
+            font-size: 30px; /* Increased font size */
+            text-align: center;
+            display: block;
+        }
+
+        .btn-primary {
+            font-size: 30px; /* Increased font size */
+        }
+
+        .custom-list {
+            list-style-type: none;
+            padding: 0;
+        }
+
+        .custom-list-item {
+            font-size: 30px;
+             margin-bottom: 10px;
+            text-align: center;
+            display: inline;
+            padding:10px;
+                color: black !important;
+    background-color: whitesmoke;
+        }
+
+        .custom-button {
+            font-size: 40px; /* Increased font size */
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            background-color: #28a745;
+            color: white;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .custom-button:hover {
+            background-color: #218838;
+        }
+        .input-group>.form-control {
+    position: relative;
+    font-size: 30px;
+    -ms-flex: 1 1 auto;
+    flex: 1 1 auto;
+    width: 1%;
+    min-width: 0;
+    margin-bottom: 0;
+}
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <a>FACE RECOGNITION ATTENDANCE SYSTEM by group 15</a>
+    </nav>
+    <div class="container">
+        <h2>Upload Your Picture for Attendance</h2>
+        <form action="/success" method="post" enctype="multipart/form-data">
+            <div class="form-group">
+                <label for="inputGroupFile02">Choose a Picture (PNG, JPG, JPEG, GIF)</label>
+                <div class="input-group">
+                    <input type="file" name="file" class="form-control" id="inputGroupFile02" required>
+                    <div class="input-group-append">
+                        <button type="submit" value="Upload" class="btn btn-primary">Submit</button>
+                    </div>
+                </div>
+            </div>
+        </form>
+    </div>
+    <div class="mx-auto text-center">
+        <ul class="custom-list">
+            <li class="text-danger custom-list-item">Please Upload PNG, JPG, JPEG, GIF Formats Only</li>
+            <br>
+            <br>
+            <li class="text-danger custom-list-item">Rename your image to your name before upload</li>
+        </ul>
+    </div>
+    <div class="mx-auto text-center">
+        <a href="http://127.0.0.1:5000/index/period2">
+            <button type="button" class="btn btn-success custom-button">Start Camera</button>
+        </a>
+    </div>
+    <footer class="mt-5 py-3 text-muted text-center footer">
+    </footer>
+</body>
+</html>

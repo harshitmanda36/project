@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Period 2 Attendance</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #1a5276; 
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        h1 {
+            text-align: center;
+            color:white
+        }
+
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            margin: 20px;
+            background-color: #fff; /* White background for the table */
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Adding a subtle box shadow */
+        }
+
+        table, th, td {
+            border: 1px solid #3498db; /* Border color - Light blue */
+            padding: 15px; /* Increased padding for better readability */
+            text-align: left;
+        }
+
+        th {
+            background-color: #2980b9; /* Dark blue for the header background */
+            color: #fff; /* White text for the header */
+        }
+
+        tr:nth-child(even) {
+            background-color: #ecf0f1; /* Alternate row color - Light gray */
+        }
+
+        tr:hover {
+            background-color: #d6eaf8; /* Hover color - Lighter blue */
+        }
+        .home-button {
+            padding: 10px 20px;
+            background-color: #1a5276; /* Dark blue background for the button */
+            color: #fff; /* White text for the button */
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+
+        .home-button:hover {
+            background-color: #154360; /* Darker blue on hover */
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Period 2 Attendance</h1>
+    <table>
+        {% for row in csv_data %}
+            <tr>
+                {% for cell in row %}
+                    <td>{{ cell }}</td>
+                {% endfor %}
+            </tr>
+        {% endfor %}
+    </table>
+    <button class="home-button" onclick="window.location.href='/'">Return to Home</button>
+</body>
+
+</html>
